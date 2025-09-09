@@ -1,3 +1,4 @@
+pip install numpy #Se instala la libreria
 import numpy as np #Se importa la libreria
 
 # Crear un arreglo de números del 1 al 5
